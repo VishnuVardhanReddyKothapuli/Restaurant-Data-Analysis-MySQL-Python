@@ -1,75 +1,58 @@
-# MySQL-Python Restaurants Project
+📑 Internship Project – Data Analysis with MySQL & Python
 
-## Project Overview
-This project analyzes a dataset of restaurants using MySQL for data querying and Python for data visualization.  
-It is designed as part of an internship task to demonstrate skills in SQL, Python (pandas, matplotlib), and data analytics.  
+This repository contains my internship project work, where I applied SQL + Python to analyze real-world datasets and deliver insights.
 
-The analysis includes insights into restaurant cuisines, ratings, online delivery, geography, and restaurant chains.
+🚀 Internship Overview
 
----
+Domain: Data Analytics
 
-## Tasks and Solutions
+Tools Used: MySQL, Python (Pandas, Matplotlib), Jupyter Notebook
 
-### Level 1
-1. **Top Cuisines Analysis**  
-   - Identify the top three most common cuisines in the dataset.  
-   - Calculate the percentage of restaurants serving each cuisine.  
-   - Visualize using bar charts with counts and percentages.  
+Focus: Data cleaning, analysis, visualization, and extracting insights for decision-making
 
-2. **City Analysis**  
-   - Identify the city with the highest number of restaurants.  
-   - Calculate the average rating for restaurants in that city.  
+📌 Internship Tasks
+🔹 Task 1 – Top Cuisines Analysis
 
-3. **Online Delivery Analysis**  
-   - Compare the average ratings of restaurants with and without online delivery.  
+Determine the top three most common cuisines in the dataset.
 
----
+Calculate the percentage of restaurants serving each of these cuisines.
 
-### Level 2
-1. **Restaurant Ratings**  
-   - Analyze the distribution of aggregate ratings.  
-   - Determine the most common rating range.  
-   - Calculate the average number of votes received by restaurants.  
+Deliverable: SQL queries + Bar chart visualization in Python.
 
-2. **Cuisine Combinations**  
-   - Identify the most common cuisine combinations.  
-   - Determine if certain combinations tend to have higher ratings.  
+🔹 Task 2 – City Analysis
 
-3. **Geographic Analysis**  
-   - Plot the locations of restaurants on a map using latitude and longitude.  
-   - Identify clusters and patterns of restaurant locations.  
+Identify the city with the highest number of restaurants.
 
-4. **Restaurant Chains**  
-   - Identify restaurant chains (restaurants with multiple branches).  
-   - Analyze ratings and popularity of different chains.  
+Calculate the average rating of restaurants in that city.
 
----
+Deliverable: SQL query + visualization (Bar/Column chart).
 
-## Tools and Technologies
-- **MySQL**: Data querying and aggregation  
-- **Python**: Data processing and visualization  
-- **Pandas**: DataFrames and manipulation  
-- **Matplotlib**: Visualizations (bar charts, scatter plots, clustering)  
-- **Seaborn**: Additional data visualization support  
-- **Jupyter Notebook**: Interactive coding and documentation  
+🔹 Task 3 – Online Delivery Insights
 
----
+Calculate the percentage of customers who prefer online delivery.
 
-## Insights
-- Certain cuisines such as North Indian and Chinese dominate the dataset.  
-- Restaurants with online delivery often have different rating distributions compared to those without delivery.  
-- Geographic analysis shows clusters of restaurants in urban areas.  
-- Popular chains can be identified and compared by their ratings and reach.  
+Deliverable: SQL query + Pie chart visualization.
 
----
+🔹 Task 4 – Price Range Analysis
 
-## How to Run
-1. Clone the repository.  
-2. Import the dataset into MySQL.  
-3. Run the Jupyter Notebook provided to execute SQL queries and generate visualizations.  
+Find the distribution of restaurants based on price range.
 
----
+Compute the percentage share of each price range.
 
-## Conclusion
-This project demonstrates SQL and Python integration for real-world data analysis.  
-It provides insights into cuisines, ratings, online delivery, geographic trends, and restaurant chains.
+Deliverable: SQL query + visualization (Bar chart).
+
+🎯 Outcomes
+
+Strengthened skills in SQL queries and Python data analysis.
+
+Learned to present data insights with visualizations.
+
+Gained experience in end-to-end data analysis workflow (querying → cleaning → analyzing → visualizing).
+
+📫 Connect With Me
+
+GitHub: VishnuVardhanReddyKothapuli
+
+LinkedIn: https://www.linkedin.com/in/kothapuli-vishnu-vardhan-reddy-8a9928287/
+
+Email: vishnureddy93460@gmail.com
